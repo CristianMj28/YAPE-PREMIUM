@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Dashboard Yape</title>
+    <link rel="stylesheet" href="dashboard.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="app-container">
+        
+        <div class="top-section">
+            <header class="dash-header">
+                <h1 class="greeting">Hola, <span id="dashUserName">Usuario</span></h1>
+                <button class="support-btn ripple-btn">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M3 18v-6a9 9 0 0 1 18 0v6"></path>
+                        <path d="M21 19a2 2 0 0 1-2 2h-1a2 2 0 0 1-2-2v-3a2 2 0 0 1 2-2h3zM3 19a2 2 0 0 0 2 2h1a2 2 0 0 0 2-2v-3a2 2 0 0 0-2-2H3z"></path>
+                    </svg>
+                </button>
+            </header>
+
+            <div class="quick-actions">
+                <div class="action-item">
+                    <button class="action-circle ripple-btn">
+                        <div class="icon-placeholder bg-blue">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="2" width="14" height="20" rx="2" ry="2"></rect><line x1="12" y1="18" x2="12.01" y2="18"></line></svg>
+                        </div>
+                    </button>
+                    <span>Recargar<br>crédito</span>
+                </div>
+                <div class="action-item">
+                    <button class="action-circle ripple-btn">
+                        <div class="icon-placeholder bg-blue-light">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2.69l5.66 5.66a8 8 0 1 1-11.31 0z"></path></svg>
+                        </div>
+                    </button>
+                    <span>Yapear<br>servicios</span>
+                </div>
+                <div class="action-item">
+                    <button class="action-circle ripple-btn">
+                        <div class="icon-placeholder bg-purple">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><polyline points="12 16 16 12 12 8"></polyline><line x1="8" y1="12" x2="16" y2="12"></line></svg>
+                        </div>
+                    </button>
+                    <span>Enviar a<br>otro Yape</span>
+                </div>
+                <div class="action-item">
+                    <button class="action-circle ripple-btn">
+                        <div class="icon-placeholder bg-white">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#7A288A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="5" x2="12" y2="19"></line><line x1="5" y1="12" x2="19" y2="12"></line></svg>
+                        </div>
+                    </button>
+                    <span>Ver todo</span>
+                </div>
+            </div>
+
+            <div class="banners-container">
+                <div class="banner-card">
+                    <div class="banner-content">
+                        <span class="banner-tag">Paga Segip</span>
+                        <h3>¿Tramitas tu Carnet o Licencia?</h3>
+                        <p><strong>PAGA AQUÍ, SIN COMPLICARTE</strong></p>
+                    </div>
+                </div>
+                <div class="carousel-dots">
+                    <div class="dot active"></div>
+                    <div class="dot"></div>
+                    <div class="dot"></div>
+                </div>
+            </div>
+        </div>
+
+        <div class="main-content-white">
+            
+            <button class="card-btn saldo-card ripple-btn" id="toggleSaldoBtn">
+                <div class="saldo-content">
+                    <svg id="saldoIcon" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#7A288A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"></path><circle cx="12" cy="12" r="3"></circle></svg>
+                    <span id="saldoText">Mostrar saldo</span>
+                </div>
+            </button>
+
+            <div class="action-row">
+                <button class="card-btn split-btn ripple-btn">
+                    <div class="icon-circle icon-green">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="5" x2="12" y2="19"></line><line x1="5" y1="12" x2="19" y2="12"></line></svg>
+                    </div>
+                    <span>Agregar dinero</span>
+                </button>
+                <button class="card-btn split-btn ripple-btn">
+                    <div class="icon-circle icon-red">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line></svg>
+                    </div>
+                    <span>Retirar dinero</span>
+                </button>
+            </div>
+
+            <div class="card-btn accordion-card ripple-btn" id="pagosFrecuentesBtn">
+                <div class="accordion-header">
+                    <div class="acc-title">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#7A288A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="8" y1="6" x2="21" y2="6"></line><line x1="8" y1="12" x2="21" y2="12"></line><line x1="8" y1="18" x2="21" y2="18"></line><line x1="3" y1="6" x2="3.01" y2="6"></line><line x1="3" y1="12" x2="3.01" y2="12"></line><line x1="3" y1="18" x2="3.01" y2="18"></line></svg>
+                        <span>Pagos frecuentes</span>
+                    </div>
+                    <svg id="accChevron" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#666" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg>
+                </div>
+                <div class="accordion-content" id="pagosContent">
+                    <p class="empty-state">Aún no tienes pagos frecuentes guardados.</p>
+                </div>
+            </div>
+        </div>
+
+        <nav class="bottom-nav">
+            <button class="nav-item active ripple-btn">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"></path><polyline points="9 22 9 12 15 12 15 22"></polyline></svg>
+                <span>Inicio</span>
+            </button>
+            <button class="nav-item ripple-btn">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="8" y1="6" x2="21" y2="6"></line><line x1="8" y1="12" x2="21" y2="12"></line><line x1="8" y1="18" x2="21" y2="18"></line><line x1="3" y1="6" x2="3.01" y2="6"></line><line x1="3" y1="12" x2="3.01" y2="12"></line><line x1="3" y1="18" x2="3.01" y2="18"></line></svg>
+                <span>Movimientos</span>
+            </button>
+            
+            <div class="nav-spacer"></div>
+
+            <button class="nav-item ripple-btn">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect><line x1="16" y1="2" x2="16" y2="6"></line><line x1="8" y1="2" x2="8" y2="6"></line><line x1="3" y1="10" x2="21" y2="10"></line></svg>
+                <span>Servicios</span>
+            </button>
+            <button class="nav-item ripple-btn">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path><circle cx="12" cy="7" r="4"></circle></svg>
+                <span>Mi Perfil</span>
+            </button>
+
+            <button class="fab-qr ripple-btn">
+                <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <rect x="3" y="3" width="7" height="7" rx="1"></rect>
+                    <rect x="14" y="3" width="7" height="7" rx="1"></rect>
+                    <rect x="14" y="14" width="7" height="7" rx="1"></rect>
+                    <rect x="3" y="14" width="7" height="7" rx="1"></rect>
+                    <circle cx="6.5" cy="6.5" r="1.5"></circle>
+                    <circle cx="17.5" cy="6.5" r="1.5"></circle>
+                    <circle cx="17.5" cy="17.5" r="1.5"></circle>
+                    <circle cx="6.5" cy="17.5" r="1.5"></circle>
+                </svg>
+            </button>
+        </nav>
+    </div>
+    <script src="dashboard.js"></script>
+</body>
+</html>

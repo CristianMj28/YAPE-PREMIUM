@@ -1,0 +1,369 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: 'Poppins', sans-serif;
+    -webkit-tap-highlight-color: transparent;
+}
+
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100dvh;
+    background-color: #121212;
+}
+
+.app-container {
+    width: 100%;
+    max-width: 400px;
+    height: 100dvh;
+    max-height: 850px;
+    background-color: #f5f5f5; /* Fondo general por detrás de todo */
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    box-shadow: 0 25px 50px rgba(0,0,0,0.5);
+    overflow: hidden;
+}
+
+@media (min-width: 401px) {
+    .app-container {
+        height: 850px;
+        border-radius: 40px; 
+        border: 8px solid #333;
+    }
+}
+
+/* --- SECCIÓN SUPERIOR MORADA --- */
+.top-section {
+    background-color: #7A288A;
+    color: white;
+    padding: 30px 20px 50px 20px; /* Padding inferior extra para el solapamiento */
+    position: relative;
+}
+
+.dash-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 25px;
+}
+
+.greeting {
+    font-size: 20px;
+    font-weight: 600;
+}
+
+.support-btn {
+    background: rgba(255, 255, 255, 0.2);
+    border: none;
+    color: white;
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+}
+
+/* Acciones Rápidas */
+.quick-actions {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 25px;
+}
+
+.action-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: 8px;
+    width: 25%;
+}
+
+.action-circle {
+    background: transparent;
+    border: none;
+    cursor: pointer;
+    border-radius: 50%;
+}
+
+.icon-placeholder {
+    width: 56px;
+    height: 56px;
+    border-radius: 20px; /* Bordes suaves estilo squircle */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.bg-blue { background-color: #4A90E2; }
+.bg-blue-light { background-color: #50E3C2; }
+.bg-purple { background-color: #9013FE; }
+.bg-white { background-color: #FFFFFF; }
+
+.action-item span {
+    font-size: 11px;
+    font-weight: 500;
+    line-height: 1.2;
+}
+
+/* Banners */
+.banners-container {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.banner-card {
+    background: linear-gradient(135deg, #e0f7fa 0%, #b2ebf2 100%);
+    border-radius: 16px;
+    padding: 15px 20px;
+    width: 100%;
+    color: #333;
+    position: relative;
+    overflow: hidden;
+    min-height: 100px;
+    display: flex;
+    align-items: center;
+}
+
+.banner-tag {
+    background: #7A288A;
+    color: white;
+    font-size: 10px;
+    font-weight: 600;
+    padding: 4px 8px;
+    border-radius: 8px;
+    position: absolute;
+    top: 10px;
+    left: 15px;
+}
+
+.banner-content {
+    margin-top: 15px;
+}
+
+.banner-content h3 { font-size: 14px; font-weight: 500; margin-bottom: 2px;}
+.banner-content p { font-size: 16px; font-weight: 700; color: #111; }
+
+.carousel-dots {
+    display: flex;
+    gap: 5px;
+    margin-top: 10px;
+}
+
+.dot {
+    width: 6px;
+    height: 6px;
+    background-color: rgba(255,255,255,0.4);
+    border-radius: 50%;
+}
+.dot.active {
+    background-color: white;
+    width: 16px;
+    border-radius: 4px;
+}
+
+/* --- SECCIÓN BLANCA (SUPERPUESTA) --- */
+.main-content-white {
+    flex: 1;
+    background-color: #f7f8fa;
+    border-radius: 24px 24px 0 0;
+    margin-top: -24px; /* Hace que se superponga al fondo morado */
+    padding: 25px 20px 100px 20px; /* Padding bottom para que el nav no tape contenido */
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    position: relative;
+    z-index: 10;
+}
+
+/* Estilos de Tarjetas (Botones principales del dashboard) */
+.card-btn {
+    background: white;
+    border: none;
+    border-radius: 16px;
+    padding: 20px;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.03);
+    cursor: pointer;
+}
+
+.saldo-card {
+    justify-content: center;
+}
+
+.saldo-content {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 18px;
+    font-weight: 600;
+    color: #333;
+}
+
+/* Fila Agregar/Retirar */
+.action-row {
+    display: flex;
+    gap: 15px;
+    width: 100%;
+}
+
+.split-btn {
+    flex: 1;
+    padding: 15px 10px;
+    flex-direction: column;
+    gap: 10px;
+    justify-content: center;
+}
+
+.split-btn span {
+    font-size: 13px;
+    font-weight: 500;
+    color: #444;
+}
+
+.icon-circle {
+    width: 32px;
+    height: 32px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+}
+
+.icon-green { background-color: #00D5A1; }
+.icon-red { background-color: #FF4760; }
+
+/* Acordeón */
+.accordion-card {
+    flex-direction: column;
+    padding: 0;
+    overflow: hidden;
+}
+
+.accordion-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    padding: 20px;
+}
+
+.acc-title {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 15px;
+    font-weight: 600;
+    color: #444;
+}
+
+.accordion-content {
+    width: 100%;
+    padding: 0 20px;
+    max-height: 0;
+    opacity: 0;
+    transition: all 0.3s ease;
+    background: #fafafa;
+    border-top: 1px solid #eee;
+}
+
+.accordion-content.open {
+    max-height: 100px;
+    padding: 20px;
+    opacity: 1;
+}
+
+.empty-state {
+    font-size: 13px;
+    color: #888;
+    text-align: center;
+}
+
+/* --- BARRA DE NAVEGACIÓN INFERIOR --- */
+.bottom-nav {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    height: 70px;
+    background-color: white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 10px;
+    box-shadow: 0 -5px 20px rgba(0,0,0,0.05);
+    z-index: 20;
+    border-radius: 20px 20px 0 0;
+}
+
+.nav-item {
+    background: transparent;
+    border: none;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 4px;
+    color: #888;
+    width: 20%;
+    height: 100%;
+    cursor: pointer;
+}
+
+.nav-item.active {
+    color: #7A288A;
+}
+
+.nav-item span {
+    font-size: 11px;
+    font-weight: 500;
+}
+
+.nav-spacer {
+    width: 20%; /* Espacio para el botón flotante */
+}
+
+/* Botón Flotante (FAB) QR */
+.fab-qr {
+    position: absolute;
+    bottom: 25px; /* Lo levanta por encima de la barra */
+    left: 50%;
+    transform: translateX(-50%);
+    width: 65px;
+    height: 65px;
+    background-color: #00D5A1;
+    border-radius: 50%;
+    border: none;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    box-shadow: 0 5px 15px rgba(0, 213, 161, 0.4);
+    cursor: pointer;
+    z-index: 30;
+    border: 5px solid #f7f8fa; /* Crea el efecto de recorte contra el fondo blanco */
+}
+
+/* EFECTO RIPPLE */
+.ripple {
+    position: absolute;
+    border-radius: 50%;
+    transform: scale(0);
+    animation: ripple-animation 0.6s linear;
+    background-color: rgba(0, 0, 0, 0.1);
+    pointer-events: none;
+}
+.top-section .ripple { background-color: rgba(255, 255, 255, 0.3); }
+@keyframes ripple-animation {
+    to { transform: scale(4); opacity: 0; }
+}
